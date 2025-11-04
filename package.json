@@ -1,0 +1,12 @@
+{
+	"author": "Simon Alexander <sa@sialex.net>",
+	"description": "Effect on Cloudflare",
+	"homepage": "https://github.com/edgepresso/edgepresso",
+	"license": "MIT",
+	"name": "edgepresso",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/edgepresso/edgepresso.git"
+	},
+	"version": "0.0.0"
+}
